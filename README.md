@@ -1,34 +1,38 @@
-# Boilerplate: Fullstack with Sass
+# Tēnā Koe
 
-## Setup
+A thank-you message board. People write a short thank-you with their name, and it shows up on a shared timeline for everyone to read. "Tēnā koe" is a te reo Māori greeting, often used to say thanks.
 
-### What's included
+Built in two days (5–6 Nov 2026) as a group project at [Dev Academy Aotearoa](https://devacademy.co.nz), with [Chris Barclay](https://github.com/Chris-Barclay-git) and [Dave Lepou](https://github.com/dave-lepou).
 
-This repo includes:
+## What it does
 
-* a single, simple API endpoint (`/api/v1/fruits`)
-* a single React component (`<App />`)
-* basic routing setup (`routes.tsx`)
-* an example database module (`server/db/fruits.js`)
-* an API client module (`client/apis/fruits.js`)
-* configuration for Vitest and testing library
-* configuration for server-side debugging in VS Code
-* configuration for preprocessing Sass
+- **Timeline:** shows every thank-you message with who wrote it.
+- **Write a message:** a form for your name and message, which saves it to the database and clears itself, ready for the next one.
+- An Express API with `GET` and `POST` routes for messages, stored in SQLite.
 
-### Installation
+## My part
 
-#### **From the Github UI**
+- Set up the database: the `messages` migration and the seed data.
+- Built the React routes and the home page.
+- Built the **Timeline** page and **Message** component, using React Query to load and cache the messages.
+- Built the **form page** that posts a new message, using a React Query mutation.
+- Merged the team's pull requests and finished off the MVP.
 
-See the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) to use Github's feature to create a new repo from a template.
+## Built with
 
+React · TypeScript · React Query · React Router · Vite · Express · Knex · SQLite · Sass
+
+## Run it locally
+
+```bash
+npm install
+npm run knex migrate:latest
+npm run knex seed:run
+npm run dev
 ```
-git clone [your-project-ssh-address]
-cd [your-project-name]
-npm install # to install dependencies
-npm run dev # to start the dev server
-```
 
-You can find the server running on [http://localhost:3000](http://localhost:3000) and the client running on [http://localhost:5173](http://localhost:5173).
+Open <http://localhost:5173>.
 
----
-[Provide feedback on this repo](https://docs.google.com/forms/d/e/1FAIpQLSfw4FGdWkLwMLlUaNQ8FtP2CTJdGDUv6Xoxrh19zIrJSkvT4Q/viewform?usp=pp_url&entry.1958421517=boilerplate-fullstack)
+## Credit
+
+Originally built in the Dev Academy cohort's GitHub ([Koanga-2026/tena-koe](https://github.com/Koanga-2026/tena-koe)). The full history is kept here so everyone's commits still show.
