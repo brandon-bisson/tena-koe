@@ -4,6 +4,12 @@ A thank-you message board. People write a short thank-you with their name, and i
 
 Built in two days (5–6 Nov 2026) as a group project at [Dev Academy Aotearoa](https://devacademy.co.nz), with [Chris Barclay](https://github.com/Chris-Barclay-git) and [Dave Lepou](https://github.com/dave-lepou).
 
+## Screenshots
+
+![The timeline of thank-you messages](docs/screenshots/timeline.jpg)
+
+![The form for writing a thank-you](docs/screenshots/write-a-message.jpg)
+
 ## What it does
 
 - **Timeline:** shows every thank-you message with who wrote it.
